@@ -1,0 +1,9 @@
+<clickhouse>
+    <!-- Отключение фоновых системных журналов ClickHouse: они пишут в system.* каждые несколько секунд
+         и создают постоянный фон на графиках вставки. query_log и part_log оставлены: они полезны для разбора. -->
+    <metric_log remove="1"/>
+    <asynchronous_metric_log remove="1"/>
+    <trace_log remove="1"/>
+    <text_log remove="1"/>
+    <processors_profile_log remove="1"/>
+</clickhouse>
